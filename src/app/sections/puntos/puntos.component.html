@@ -1,0 +1,37 @@
+<section class="section" id="puntos">
+    <div class="container">
+      <div class="head">
+        <h2>Puntos de reciclaje</h2>
+        <p>Datos de muestra con fines ilustrativos. Verifica horarios antes de ir.</p>
+      </div>
+  
+      <div class="filters">
+        <button class="chip" [class.active]="filtroActivo === f" *ngFor="let f of filtros" (click)="setFiltro(f)">
+          {{ f }}
+        </button>
+      </div>
+  
+      <div class="cards">
+        <article class="card punto" *ngFor="let p of puntosFiltrados">
+          <div class="punto__top">
+            <h3>{{ p.nombre }}</h3>
+            <span class="badge" *ngIf="p.destacado">Popular</span>
+          </div>
+          <p class="punto__dir"><span class="material-symbols-rounded">location_on</span> {{ p.direccion }}</p>
+          <p class="punto__hor"><span class="material-symbols-rounded">schedule</span> {{ p.horario }}</p>
+          <div class="punto__cat">
+            <span class="tag" *ngFor="let c of p.categorias">{{ c }}</span>
+          </div>
+          <div class="punto__cta">
+            <a class="btn btn--ghost" href="#!" aria-label="Ver en mapa">
+              <span class="material-symbols-rounded">map</span> Ver en mapa
+            </a>
+            <a class="btn" href="#!" aria-label="Cómo llegar">
+              <span class="material-symbols-rounded">directions</span> Cómo llegar
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  

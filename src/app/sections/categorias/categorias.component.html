@@ -1,0 +1,17 @@
+<section class="section" id="categorias">
+    <div class="container">
+      <h2>Categorías que aceptan</h2>
+      <p>Para que tus residuos tengan segunda vida, entrégalos limpios y secos.</p>
+  
+      <div class="grid">
+        <article class="card item" *ngFor="let c of categorias">
+          <span class="material-symbols-rounded item__icon">{{ c.icon }}</span>
+          <div class="item__txt">
+            <h3>{{ c.nombre }}</h3>
+            <p>{{ c.desc }}</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  

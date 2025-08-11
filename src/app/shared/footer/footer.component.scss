@@ -1,0 +1,6 @@
+.footer { padding-top: 48px; padding-bottom: 48px; border-top: 1px solid rgba(255,255,255,0.06); }
+.foot { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; justify-content: space-between; }
+.brand p { margin: 6px 0 0; color: var(--muted); }
+.links { display: grid; gap: 6px; }
+.links a { color: var(--muted); text-decoration: none; }
+.links a:hover { color: var(--text); }
